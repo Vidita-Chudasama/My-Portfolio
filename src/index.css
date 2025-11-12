@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small utility to ensure visible body bg */
+html,body,#root{height:100%;}
